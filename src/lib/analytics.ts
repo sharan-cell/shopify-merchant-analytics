@@ -24,8 +24,9 @@ export type DateValue = string | Date;
 
 export type DateRange = { startDate: DateValue; endDate: DateValue };
 
-const asDateString = (value: DateValue) =>
-  value instanceof Date ? value.toISOString().slice(0, 10) : value.slice(0, 10);
+import { toDateOnly } from "./date-utils";
+
+const asDateString = (value: DateValue) => toDateOnly(value);
 
 const inRange = (value: string | null | undefined, { startDate, endDate }: DateRange) => {
   if (!value) return false;
