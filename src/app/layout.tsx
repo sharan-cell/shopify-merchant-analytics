@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Shopify Merchant Analytics",
-  description: "Shopify analytics dashboard",
+  title: "Store performance | Shopify Merchant Analytics",
+  description: "A focused view of revenue, products, sales trends, returns, and repeat customers.",
 };
 
 export default function RootLayout({
